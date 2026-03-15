@@ -1,0 +1,12 @@
+# Firmware files (placed in ./current/ but not committed)
+*.uf2
+
+# Build / temp artifacts
+*.tmp
+*.log
+*.bak
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
